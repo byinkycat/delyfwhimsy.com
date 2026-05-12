@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>delyf.whimsy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body style="background:#111;color:white;font-family:sans-serif;text-align:center;padding:40px;">
+
+<h1>delyf.whimsy</h1>
+
+<p>Official aesthetic handmade store.</p>
+
+<img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=800&auto=format&fit=crop"
+width="250"
+style="border-radius:20px;">
+
+<br><br>
+
+<a href="https://shopee.co.id"
+style="background:orange;color:white;padding:15px 25px;border-radius:15px;text-decoration:none;">
+Beli di Shopee
+</a>
+
+</body>
+</html>
